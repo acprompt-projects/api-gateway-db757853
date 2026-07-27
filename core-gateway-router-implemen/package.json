@@ -1,0 +1,16 @@
+{
+  "name": "core-gateway-router",
+  "version": "1.0.0",
+  "description": "Express-based API Gateway with dynamic routing, proxying, and rate limiting",
+  "main": "gateway.js",
+  "scripts": {
+    "start": "node gateway.js",
+    "dev": "node --watch gateway.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "http-proxy-middleware": "^2.2.3",
+    "morgan": "^1.10.0"
+  }
+}
